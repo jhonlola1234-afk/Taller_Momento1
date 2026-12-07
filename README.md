@@ -1,26 +1,25 @@
-﻿# Gestion de Notas - Momento 1
+﻿# Tarea - Momento 1
 
-Aplicacion de consola en Python con menu interactivo para registrar ingresos, notas y ver promedios.
+Programa en Python para registrar ingresos y notas y sacar el promedio desde un menu en consola.
 
-## Estructura
+## Como usarlo
+
+Clonar el repo y crear el entorno virtual:
 
 ```
-.
-├── src/
-│   └── main.py
-├── requirements.txt
-├── .gitignore
-└── README.md
+py -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Ejecutar:
+
+```
+py src/main.py
 ```
 
 ## Ramas
 
-- `main`: version estable.
-- `develop`: integracion de funcionalidades.
-- `feature/<nombre>`: una rama por funcionalidad (ej: `feature/aprueba`), se crea desde `develop` y se fusiona a `develop`.
-
-## Ejecutar
-
-```
-python src/main.py
-```
+- main: version final
+- develop: donde se van juntando los cambios
+- feature/...: una rama por cada cosa nueva, despues se une a develop
